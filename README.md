@@ -30,14 +30,6 @@
 
 ---
 
-## 📊 GitHub Contributions
-
-<div align="left">
-  <img src="https://ssr-contributions-svg.vercel.app/_/lucasrds401?chart=calendar&flatten=2&theme=dark&widget_size=large" width="100%" alt="GitHub Contributions" />
-</div>
-
----
-
 ## 📬 Contact Me
 
 <div align="left">
