@@ -30,13 +30,28 @@
 
 ---
 
+## 📊 GitHub Stats & Contributions
+
+<div align="left">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&langs_count=7&theme=tokyonight"/>
+</div>
+
+<br/>
+
+<div align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO_GITHUB&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+</div>
+
+---
+
 ## 📬 Contact Me
 
 <div align="left">
   <a href="https://www.instagram.com/lucasl.__/" target="_blank">
     <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
   </a> 
-  <a href="www.linkedin.com/in/lucasrdsilva" target="_blank">
+  <a href="https://www.linkedin.com/in/lucasrdsilva" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
   </a> 
   <a href="mailto:lucasrdsprof@gmail.com">
