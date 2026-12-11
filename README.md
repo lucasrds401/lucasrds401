@@ -34,7 +34,11 @@
 
 <div align="left">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&langs_count=7&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<div align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucasrds401&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+</div>
+
+---&layout=compact&langs_count=7&theme=tokyonight"/>
 </div>
 
 <br/>
