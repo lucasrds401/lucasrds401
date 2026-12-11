@@ -30,16 +30,9 @@
 
 ---
 
-## 📅 Contributions by Day
+## 📊 GitHub Contributions
 
-| Day | Focus & Contributions |
-| :--- | :--- |
-| **Monday** | Python practice & algorithms |
-| **Tuesday** | Web basics (HTML & CSS) & exercises |
-| **Wednesday** | Java & C coursework / problem solving |
-| **Thursday** | Project commits & code refactoring |
-| **Friday** | Documentation & review |
-| **Weekend** | Side projects & experiments |
+![Lucas's GitHub chart](https://ghchart.rshah.org/lucasrds401)
 
 ---
 
