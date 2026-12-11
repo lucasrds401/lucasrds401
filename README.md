@@ -30,10 +30,16 @@
 
 ---
 
-## 🚀 Contributions & Projects
+## 📅 Contributions by Day
 
-- **MyBooks** — Mobile application for organizing books, tracking reading progress, and writing reviews.
-- **Educational Robotics (OBR)** — Teaching and preparation materials for high school students participating in the Brazilian Robotics Olympiad.
+| Day | Focus & Contributions |
+| :--- | :--- |
+| **Monday** | Python practice & algorithms |
+| **Tuesday** | Web basics (HTML & CSS) & exercises |
+| **Wednesday** | Java & C coursework / problem solving |
+| **Thursday** | Project commits & code refactoring |
+| **Friday** | Documentation & review |
+| **Weekend** | Side projects & experiments |
 
 ---
 
