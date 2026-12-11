@@ -1,7 +1,5 @@
 <h1 align="left">👋 Hello World! I'm Lucas Rodrigues</h1>
 
----
-
 ## 📌 About Me
 
 - 🌱 Currently studying **Python**
