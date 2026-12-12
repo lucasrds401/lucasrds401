@@ -1,9 +1,9 @@
-<h1 align="left">👋 Hello World! I'm Lucas Rodrigues</h1>
+# 👋 Hello World! I'm Lucas Rodrigues
 
 ## 📌 About Me
 
 - 🌱 Currently studying **Python**
-- 🖥 Experience with: **HTML, CSS, Python, Java and C**
+- 🖥 Experience with: **HTML, CSS, JavaScript, Python, Java and C**
 - 📫 Contact me: **lucardsprof@gmail.com**
 
 ---
@@ -24,6 +24,9 @@
   <img width="12" />
 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"/>
+  <img width="12" />
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"/>
 </div>
 
 ---
